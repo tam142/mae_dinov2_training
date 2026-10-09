@@ -1,0 +1,90 @@
+[2026-10-08T15:17:47+00:00] lora-fix orchestrate start
+[2026-10-08T15:17:47+00:00] wait /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_m2f/mae518lora_n100_s123/.done
+[2026-10-08T15:42:47+00:00] ready /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_m2f/mae518lora_n100_s123/.done
+[2026-10-08T15:42:47+00:00] wait /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_m2f/mae518_n100_s456/.done
+[2026-10-08T16:07:17+00:00] ready /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_m2f/mae518_n100_s456/.done
+[2026-10-08T16:07:17+00:00] wait /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_m2f/mae518lora_n100_s456/.done
+[2026-10-08T16:07:17+00:00] ready /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_m2f/mae518lora_n100_s456/.done
+[2026-10-08T16:07:17+00:00] wait for GPU memory to drop
+index, memory.used [MiB]
+0, 1 MiB
+1, 1 MiB
+2, 1 MiB
+3, 1 MiB
+[32mActivated conda/uv virtual environment at [36m/venv/main[0m
+[2026-10-08T16:07:18+00:00] SSL LoRA-fix start
+W1008 16:07:19.960000 291550 site-packages/torch/distributed/run.py:851] 
+W1008 16:07:19.960000 291550 site-packages/torch/distributed/run.py:851] *****************************************
+W1008 16:07:19.960000 291550 site-packages/torch/distributed/run.py:851] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1008 16:07:19.960000 291550 site-packages/torch/distributed/run.py:851] *****************************************
+{"images": 52020, "world": 4, "img_size": 518, "batch_per_gpu": 16, "accum": 2, "eff_bs": 128, "lr": 7.5e-05, "steps_per_epoch": 406, "epochs": 20, "n_last": 0, "lora": true, "lora_last": 4, "mask_ratio": 0.5, "crop_scale": [0.5, 1.0], "grad_checkpoint": true}
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/swiglu_ffn.py:44: UserWarning: xFormers is available (SwiGLU)
+  warnings.warn("xFormers is available (SwiGLU)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/attention.py:28: UserWarning: xFormers is available (Attention)
+  warnings.warn("xFormers is available (Attention)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is available (Block)
+  warnings.warn("xFormers is available (Block)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/swiglu_ffn.py:44: UserWarning: xFormers is available (SwiGLU)
+  warnings.warn("xFormers is available (SwiGLU)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/attention.py:28: UserWarning: xFormers is available (Attention)
+  warnings.warn("xFormers is available (Attention)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is available (Block)
+  warnings.warn("xFormers is available (Block)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/swiglu_ffn.py:44: UserWarning: xFormers is available (SwiGLU)
+  warnings.warn("xFormers is available (SwiGLU)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/attention.py:28: UserWarning: xFormers is available (Attention)
+  warnings.warn("xFormers is available (Attention)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is available (Block)
+  warnings.warn("xFormers is available (Block)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/swiglu_ffn.py:44: UserWarning: xFormers is available (SwiGLU)
+  warnings.warn("xFormers is available (SwiGLU)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/attention.py:28: UserWarning: xFormers is available (Attention)
+  warnings.warn("xFormers is available (Attention)")
+/workspace/dinov2_eval_notebook/dinov2/dinov2/layers/block.py:35: UserWarning: xFormers is available (Block)
+  warnings.warn("xFormers is available (Block)")
+loaded DINOv2 encoder /workspace/checkpoints/dinov2_vitl14_pretrain.pth
+  missing=[] n=0
+  unexpected=[] n=0
+{"encoder_trainable": 0, "lora_params": 262144, "norm_frozen": true}
+[rank1]:[W1008 16:07:33.532368400 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+[rank2]:[W1008 16:07:33.600235152 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+[rank3]:[W1008 16:07:33.623845489 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+[rank0]:[W1008 16:07:33.631147994 reducer.cpp:1502] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+{"epoch": 0, "loss": 0.9203526179485133, "lr": 0.0001125, "seconds": 342.54307317733765, "step": 406}
+{"epoch": 1, "loss": 0.7962614832987339, "lr": 0.000225, "seconds": 686.8685119152069, "step": 812}
+{"freeze_decoder_epoch": 2, "n_params": 103}
+{"epoch": 2, "loss": 0.7890958827851441, "lr": 0.000225, "seconds": 998.988646030426, "step": 1218}
+{"epoch": 3, "loss": 0.7894579765244658, "lr": 0.0002232908722138734, "seconds": 1312.905705690384, "step": 1624}
+interpolated alpha=0.3 mixed=343/343
+saved /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f.pth and /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f_interp_a0.3.pth pos=(1, 1370, 1024)
+{"epoch": 4, "loss": 0.7862305179458534, "lr": 0.0002182154198384147, "seconds": 1630.5345132350922, "step": 2030}
+{"epoch": 5, "loss": 0.7877986686570304, "lr": 0.00020992785792574937, "seconds": 1946.32674908638, "step": 2436}
+{"epoch": 6, "loss": 0.7837249279903074, "lr": 0.000198679999850885, "seconds": 2259.549738407135, "step": 2842}
+{"epoch": 7, "loss": 0.7838831021280711, "lr": 0.00018481360608973567, "seconds": 2573.507033109665, "step": 3248}
+interpolated alpha=0.3 mixed=343/343
+saved /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f.pth and /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f_interp_a0.3.pth pos=(1, 1370, 1024)
+{"epoch": 8, "loss": 0.7849771067720329, "lr": 0.00016875, "seconds": 2890.34693980217, "step": 3654}
+{"epoch": 9, "loss": 0.7847099451742736, "lr": 0.00015097726612413776, "seconds": 3201.4164044857025, "step": 4060}
+{"epoch": 10, "loss": 0.7846811313200467, "lr": 0.0001320354199875297, "seconds": 3515.841006040573, "step": 4466}
+{"epoch": 11, "loss": 0.7849050979749322, "lr": 0.0001125, "seconds": 3830.304622888565, "step": 4872}
+interpolated alpha=0.3 mixed=343/343
+saved /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f.pth and /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f_interp_a0.3.pth pos=(1, 1370, 1024)
+{"epoch": 12, "loss": 0.7850367451095815, "lr": 9.296458001247034e-05, "seconds": 4146.371916294098, "step": 5278}
+{"epoch": 13, "loss": 0.7876077444829377, "lr": 7.402273387586228e-05, "seconds": 4460.713960647583, "step": 5684}
+{"epoch": 14, "loss": 0.7846118878261209, "lr": 5.6250000000000026e-05, "seconds": 4774.55465054512, "step": 6090}
+{"epoch": 15, "loss": 0.7838604833398547, "lr": 4.018639391026432e-05, "seconds": 5088.223150014877, "step": 6496}
+interpolated alpha=0.3 mixed=343/343
+saved /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f.pth and /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f_interp_a0.3.pth pos=(1, 1370, 1024)
+{"epoch": 16, "loss": 0.7841504210321774, "lr": 2.6320000149114986e-05, "seconds": 5403.935908317566, "step": 6902}
+{"epoch": 17, "loss": 0.78420046089318, "lr": 1.5072142074250645e-05, "seconds": 5718.247362375259, "step": 7308}
+{"epoch": 18, "loss": 0.7825964838266373, "lr": 6.784580161585314e-06, "seconds": 6030.96729016304, "step": 7714}
+{"epoch": 19, "loss": 0.7806867566601984, "lr": 1.7091277861265976e-06, "seconds": 6346.654257297516, "step": 8120}
+interpolated alpha=0.3 mixed=343/343
+saved /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f.pth and /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f_interp_a0.3.pth pos=(1, 1370, 1024)
+interpolated alpha=0.3 mixed=343/343
+saved /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f.pth and /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f_interp_a0.3.pth pos=(1, 1370, 1024)
+/venv/main/lib/python3.12/site-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.
+  return func(*args, **kwargs)
+[2026-10-08T17:53:30+00:00] SSL LoRA-fix done
+copied /workspace/dinov2_eval_notebook/work_dirs/mae_dinov2_518_lora_fix_ssl/encoder_m2f.pth -> /workspace/checkpoints/for_m2f/mae_dinov2_518_lora_fix_vitl14.pth
+[2026-10-08T17:53:32+00:00] queued 3 M2F jobs; tmux mae_dinov2_518_lora_fix
